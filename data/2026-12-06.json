@@ -1,0 +1,443 @@
+{
+  "briefs": [
+    {
+      "n": 14,
+      "place": "Kyiv",
+      "source": "Ukrinform",
+      "text": "117 drones downed of 127"
+    },
+    {
+      "n": 15,
+      "place": "Tver",
+      "source": "United24",
+      "text": "Ukraine drones hit missile plant"
+    },
+    {
+      "n": 16,
+      "place": "Uvira",
+      "source": "Al Jazeera",
+      "text": "Rebels advance, families flee"
+    },
+    {
+      "n": 17,
+      "place": "Congo",
+      "source": "Reuters",
+      "text": "Ebola supply workers killed"
+    },
+    {
+      "n": 18,
+      "place": "Shanghai",
+      "source": "Reuters",
+      "text": "China drives off Japanese boat"
+    },
+    {
+      "n": 19,
+      "place": "New York",
+      "source": "Coindoo",
+      "text": "US stocks go 23/5 tonight"
+    },
+    {
+      "n": 20,
+      "place": "Detroit",
+      "source": "Reuters",
+      "text": "Celtics beat Pistons 117-103"
+    },
+    {
+      "n": 21,
+      "place": "Auckland",
+      "source": "CalledItMate",
+      "text": "Utd 3-1 Birkenhead"
+    },
+    {
+      "n": 22,
+      "place": "New York",
+      "source": "Fool",
+      "text": "S&P worst Nov since 2008"
+    },
+    {
+      "n": 23,
+      "place": "Mumbai",
+      "source": "IANS",
+      "text": "Fed, RBI, CPI guide week"
+    },
+    {
+      "n": 24,
+      "place": "Bloomington",
+      "source": "Sportradar",
+      "text": "Indiana 31, UCLA 21"
+    },
+    {
+      "n": 25,
+      "place": "Peru",
+      "source": "ONPE",
+      "text": "Votes in 15 regional runoffs"
+    },
+    {
+      "n": 26,
+      "place": "Bondi",
+      "source": "AFP",
+      "text": "Man held before memorial"
+    },
+    {
+      "n": 27,
+      "place": "Washington",
+      "source": "UPI",
+      "text": "Trump pardons Billie Holiday"
+    },
+    {
+      "n": 28,
+      "place": "Iracoubo",
+      "source": "AP",
+      "text": "Six Indigenous remains buried"
+    },
+    {
+      "n": 29,
+      "place": "Kyiv",
+      "source": "Kyiv Post",
+      "text": "875 sq km freed this year"
+    },
+    {
+      "n": 30,
+      "place": "Tokyo",
+      "source": "UDN",
+      "text": "BOJ plans third rate hike"
+    },
+    {
+      "n": 31,
+      "place": "Sydney",
+      "source": "Meta",
+      "text": "Meta removed 1.5m teen accounts"
+    },
+    {
+      "n": 32,
+      "place": "Amsterdam",
+      "source": "Al Jazeera",
+      "text": "Black Pete tradition changing"
+    },
+    {
+      "n": 33,
+      "place": "Taipei",
+      "source": "LTN",
+      "text": "Premier blocks NT$20,000 handout"
+    }
+  ],
+  "date_check": "Left out as earlier news: Russian strikes kill 12 (5 Dec), MI6 600,000 toll (5 Dec), Fort Hood execution (5 Dec), Reko Diq killings (5 Dec), Barcelona 4-1 (5 Dec), Lagarde WEF job (5 Dec). Not yet: F1 finale, N. London derby, Gambia result, Peru results.",
+  "date_display": "Sunday 6 December 2026",
+  "date_short": "Sunday 6 December 2026",
+  "footer_left": "Every story here happened, or was first reported, on Sunday 6 December 2026 · Claims are attributed",
+  "lead_art_h": 80,
+  "lead_layout": "wide_first",
+  "leads": [
+    {
+      "art": "war_city",
+      "art_params": {},
+      "domain": "War",
+      "headline": "Israel says it killed Hamas military chief in Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "n": 1,
+      "place": "Gaza City, Gaza",
+      "region": "Middle East",
+      "source": "AP",
+      "status": "Officials say",
+      "summary": "An overnight strike in Gaza City killed Nafez Sabih, head of Hamas's military wing, Israel said; Shifa Hospital put the dead at six, including two children. He was the fifth Al-Qassam commander killed since October 2023."
+    },
+    {
+      "art": "market_down",
+      "art_params": {
+        "rows": [
+          [
+            "Bitcoin",
+            "$43,728"
+          ],
+          [
+            "S&P 500",
+            "7,297.07"
+          ],
+          [
+            "Nasdaq",
+            "24,187"
+          ],
+          [
+            "Nvidia",
+            "$138.81"
+          ]
+        ]
+      },
+      "domain": "Markets",
+      "headline": "Bitcoin at $43,728 after 26% weekly rout",
+      "lat": 40.71,
+      "lon": -74.01,
+      "n": 2,
+      "place": "New York, USA",
+      "region": "Global",
+      "source": "FinanceFeeds",
+      "status": "Reported",
+      "summary": "Bitcoin traded at $43,728 at 06:43 UTC Sunday, down 26.6% in a week after a Saturday low of $40,833; the S&P 500 closed Friday at 7,297.07, the Nasdaq at 24,187 and Nvidia at $138.81."
+    },
+    {
+      "art": "war_city",
+      "art_params": {},
+      "domain": "War",
+      "headline": "Israel says it killed Hamas military chief in Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "n": 1,
+      "place": "Gaza City, Gaza",
+      "region": "Middle East",
+      "source": "AP",
+      "status": "Officials say",
+      "summary": "An overnight strike in Gaza City killed Nafez Sabih, head of Hamas's military wing, Israel said; Shifa Hospital put the dead at six, including two children. He was the fifth Al-Qassam commander killed since October 2023."
+    }
+  ],
+  "mids": [
+    {
+      "art": "war_city",
+      "art_data": "117 clashes",
+      "art_params": {},
+      "domain": "Ukraine war",
+      "headline": "117 clashes in a day, heaviest near Kostiantynivka",
+      "lat": 48.53,
+      "lon": 37.71,
+      "n": 4,
+      "place": "Kostiantynivka",
+      "region": "Europe",
+      "source": "Ukrinform",
+      "status": "Reported",
+      "summary": "117 clashes in a day, heaviest near Kostiantynivka; 206 bombs fired."
+    },
+    {
+      "art": "missile_field",
+      "art_data": "3 drones downed",
+      "art_params": {},
+      "domain": "Middle East",
+      "headline": "Saudi defences down Houthi drones aimed at Riyadh",
+      "lat": 24.71,
+      "lon": 46.68,
+      "n": 5,
+      "place": "Riyadh, Saudi Arabia",
+      "region": "Middle East",
+      "source": "Arab News",
+      "status": "Intercepted",
+      "summary": "3 Houthi drones aimed at Riyadh downed, and 1 in the south, on Sunday."
+    },
+    {
+      "art": "crowd",
+      "art_data": "80+ hurt",
+      "art_params": {
+        "banner": "STOP THE ESCALATION"
+      },
+      "domain": "Politics",
+      "headline": "Aoun urges calm after five days of Hezbollah protests",
+      "lat": 33.89,
+      "lon": 35.5,
+      "n": 6,
+      "place": "Beirut, Lebanon",
+      "region": "Middle East",
+      "source": "Reuters",
+      "status": "Ongoing",
+      "summary": "Aoun urges calm after 5 days of protests; 80+ security staff hurt."
+    },
+    {
+      "art": "generic",
+      "art_data": "record 63",
+      "art_params": {},
+      "domain": "Golf",
+      "headline": "Niemann wins Australian Open in playoff",
+      "lat": -37.81,
+      "lon": 144.96,
+      "n": 7,
+      "place": "Melbourne, Australia",
+      "region": "Oceania",
+      "source": "Reuters",
+      "status": "Confirmed",
+      "summary": "Niemann beat Hisatsune in a playoff; Hisatsune shot a record 63."
+    },
+    {
+      "art": "cricket",
+      "art_data": "209 beats 143",
+      "art_params": {},
+      "domain": "Cricket",
+      "headline": "Nepal beat Uganda by 66 runs in qualifier",
+      "lat": 27.68,
+      "lon": 85.28,
+      "n": 8,
+      "place": "Kirtipur, Nepal",
+      "region": "Asia",
+      "source": "ESPNcricinfo",
+      "status": "Confirmed",
+      "summary": "Nepal 209 beat Uganda 143 by 66 runs in the World Cup qualifier."
+    },
+    {
+      "art": "cricket",
+      "art_data": "5-47 on debut",
+      "art_params": {},
+      "domain": "Cricket",
+      "headline": "WA beat NSW by nine wickets at the SCG",
+      "lat": -33.87,
+      "lon": 151.21,
+      "n": 9,
+      "place": "Sydney, Australia",
+      "region": "Oceania",
+      "source": "ESPNcricinfo",
+      "status": "Confirmed",
+      "summary": "Malajczuk took 5-47 on debut as WA beat NSW by nine wickets."
+    },
+    {
+      "art": "ruins",
+      "art_data": "2 killed",
+      "art_params": {},
+      "domain": "Disaster",
+      "headline": "Market collapses in East Java, killing two",
+      "lat": -7.97,
+      "lon": 112.63,
+      "n": 10,
+      "place": "Malang, Indonesia",
+      "region": "Asia",
+      "source": "Straits Times",
+      "status": "Officials' count",
+      "summary": "Market section collapses before dawn in Malang, killing 2, officials say"
+    },
+    {
+      "art": "generic",
+      "art_data": "5th fatal attack",
+      "art_params": {},
+      "domain": "Disaster",
+      "headline": "Surfer killed in shark attack in NSW",
+      "lat": -36.22,
+      "lon": 150.13,
+      "n": 11,
+      "place": "Narooma, Australia",
+      "region": "Oceania",
+      "source": "Reuters",
+      "status": "Reported",
+      "summary": "Surfer in his 20s killed at Narooma; 5th fatal attack in 2026."
+    },
+    {
+      "art": "climate",
+      "art_data": "144,000 hit",
+      "art_params": {},
+      "domain": "Weather",
+      "headline": "El Niño floods hit Ecuador coast",
+      "lat": -0.59,
+      "lon": -80.41,
+      "n": 12,
+      "place": "San Vicente, Ecuador",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "status": "Reported",
+      "summary": "El Niño floods kill 1, leave 3 missing; 144,000 hit since August."
+    },
+    {
+      "art": "vote",
+      "art_data": "110,759 votes",
+      "art_params": {},
+      "domain": "Politics",
+      "headline": "Barrow leads Gambia count as votes tallied",
+      "lat": 13.45,
+      "lon": -16.58,
+      "n": 13,
+      "place": "Banjul, The Gambia",
+      "region": "Africa",
+      "source": "3News",
+      "status": "Ongoing",
+      "summary": "Barrow 110,759, Darboe 55,547; 21 of 53 in, no winner yet."
+    }
+  ],
+  "regions_bar": [
+    {
+      "color": [
+        46,
+        84,
+        138
+      ],
+      "count": 5,
+      "name": "Europe"
+    },
+    {
+      "color": [
+        52,
+        118,
+        124
+      ],
+      "count": 6,
+      "name": "Asia"
+    },
+    {
+      "color": [
+        172,
+        42,
+        34
+      ],
+      "count": 4,
+      "name": "Middle East"
+    },
+    {
+      "color": [
+        112,
+        84,
+        150
+      ],
+      "count": 3,
+      "name": "Africa"
+    },
+    {
+      "color": [
+        196,
+        132,
+        40
+      ],
+      "count": 6,
+      "name": "Americas"
+    },
+    {
+      "color": [
+        110,
+        114,
+        122
+      ],
+      "count": 6,
+      "name": "Oceania"
+    },
+    {
+      "color": [
+        86,
+        128,
+        84
+      ],
+      "count": 3,
+      "name": "Global"
+    }
+  ],
+  "regions_total": 7,
+  "standfirst": "Israel says it killed Hamas's military chief in Gaza · Bitcoin at $43,728 after a 26% weekly rout · Eisenkot faces a midnight deadline",
+  "stats": [
+    {
+      "label": "killed in Gaza City strike, Shifa Hospital says",
+      "value": "6"
+    },
+    {
+      "label": "Bitcoin at 06:43 UTC on Sunday",
+      "value": "$43,728"
+    },
+    {
+      "label": "clashes in a day on Ukraine's front line",
+      "value": "117"
+    },
+    {
+      "label": "people hit by El Niño floods in Ecuador",
+      "value": "144,000"
+    },
+    {
+      "label": "votes for Barrow in Gambia, 21 of 53 in",
+      "value": "110,759"
+    },
+    {
+      "label": "electors in Peru's regional runoffs",
+      "value": "12.47m"
+    }
+  ],
+  "stories_total": 33,
+  "v27": true,
+  "weekday": "Sunday"
+}
